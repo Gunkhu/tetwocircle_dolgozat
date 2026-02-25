@@ -1,5 +1,6 @@
 import { calcArea } from "../src/circle.js";
 import { expect } from "chai";
+import assert from 'assert'
 
 describe('Területszámítás tesztelése',()=>{
     it('rad_in_30_out_2827.43',()=>{
@@ -32,7 +33,19 @@ describe('Területszámítás tesztelése',()=>{
 })
 
 describe('Running into error',()=>{
-    it('rad_in_0_out_error',()=>{})
 
-    it('rad_in_10000001_out_error',()=>{})
+    it('rad_in_0_out_error',()=>{
+        const radius = 0
+        assert.throws(()=>{
+            calcArea(radius)
+        })
+    })
+
+
+    it('rad_in_10000001_out_error',()=>{
+        const radius = 10000001
+        assert.throws(()=>{
+            calcArea(radius)
+        })
+    })
 })
