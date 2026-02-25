@@ -1,3 +1,13 @@
+/*
+* File: circleTest.spec.js
+* Author: Csorba Péter
+* Copyright: 2026, Csorba Péter
+* Group: Szoft I/N
+* Date: 2026-02-25
+* Github: https://github.com/Gunkhu
+* Licenc: MIT
+*/
+
 import { calcArea } from "../src/circle.js";
 import { expect } from "chai";
 import assert from 'assert'
